@@ -1,0 +1,20 @@
+{
+  "name": "pratikum-4-juann",
+  "version": "1.0.0",
+  "description": "Proyek Express untuk Praktikum 4 Juann",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Juann",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
